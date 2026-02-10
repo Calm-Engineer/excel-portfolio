@@ -1,6 +1,6 @@
 # 📊 Excel Portfolio
 
-A comprehensive collection of Microsoft Excel exercises, formulas, and real-world assignments completed during the **Data Science with Ajay Yadav** course — covering fundamentals through advanced Power Query transformations and pivot tables.
+A comprehensive collection of Microsoft Excel exercises, formulas, and real-world assignments completed during a **Data Science training program** — covering fundamentals through advanced Power Query transformations and pivot tables.
 
 ---
 
@@ -135,3 +135,5 @@ excel-portfolio/
 ## 📜 License
 
 This repository contains coursework completed as part of a data analytics training program. For educational reference only.
+
+> **Disclaimer:** All assignment datasets (JP Morgan, Lenskart, BrowserStack) contain **mock/practice data** provided for educational purposes. No proprietary or confidential company data is included.
