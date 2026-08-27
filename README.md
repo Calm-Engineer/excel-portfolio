@@ -85,6 +85,16 @@ excel-portfolio/
 | 27 | API Data from Web | Importing data from web APIs |
 | 28 | Data Analyst Test | End-to-end Power Query challenge |
 | — | Sales Data (2016–2019) | Multi-file append exercise |
+| — | source-data/ | Raw source workbook for the Vehicle Sales exercise (`PersonalVehicleSalesGlobal.xlsx`) |
+
+> **Note on refreshable queries:** `PQE_Answer_Classwork4.xlsx`, `26_EXaa_P1-AmazingMartEU2.xlsx`,
+> and `25_EXaa_PersonalVehicleSalesGlobal.xlsx` load data from other files in this repo
+> (`sales-data/`, a sibling workbook, and `source-data/` respectively). Power Query has no
+> built-in "relative to this workbook" path syntax, so each of these three files carries a
+> hidden `PQPath` sheet holding `=CELL("filename",A1)` and a `WorkbookPath` defined name —
+> together these let the query resolve its own folder at refresh time, so **Data > Refresh
+> All** works no matter where this repo is cloned to. Everything else in this repo is
+> query-free or sources only from its own workbook.
 
 ---
 
